@@ -1,0 +1,11 @@
+# Python / Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Logs & Archives
+*.log
+debug_log.txt
+email_inbox.log
+anticrisp.zip
+.env
